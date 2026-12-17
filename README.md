@@ -48,8 +48,9 @@ This is a common enough point of confusion (inclusive vs. exclusive) that it's w
 
 ## Why this exists
 
-We build [Receipt Extraction](https://github.com/acjlabs/receipt-extraction), a hosted API/MCP server
-that turns receipt and invoice images into structured JSON with AU GST/ABN handling built in. This
+We build [Receipt Extraction](https://github.com/acjlabs/receipt-extraction), a hosted service
+that turns receipt and invoice images into structured JSON with AU GST/ABN handling built in.
+ACJ's hosted services are a work in progress and not available for public use yet. This
 package is the small, standalone piece of that: the actual checksum and tax-rate math, with no vision
 model, no hosting, no API key — just the arithmetic, MIT-licensed, for anyone who needs it on its own.
 
